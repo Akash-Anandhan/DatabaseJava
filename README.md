@@ -1,6 +1,3 @@
-Here’s a concise **README.md** you can drop into your GitHub repo:
-
-````markdown
 # Employee JDBC App
 
 A simple Java console application to manage employees using JDBC.  
